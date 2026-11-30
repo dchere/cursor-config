@@ -24,8 +24,8 @@ When the user reports a defect (`bug`, `broken`, `fix`, `regression`, or current
 Launch **critic** with **bug check**. Do not launch Dima. Branch on the verdict in **developer-workflow**.
 
 - `ALREADY SPECIFIED` → no new ADR. Launch **tester**, then **test check**, per **developer-workflow** **Retries**. `READY` starts Phase 1 for those scenario ids.
-- `CHANGES A SCENARIO` → stop. Show the quoted scenario. `yes` starts the outcome gate. "The old scenario stands" switches to `ALREADY SPECIFIED`.
-- `NOT SPECIFIED` → stop. Ask whether they want a new ADR. Do not invent one.
+- `CHANGES A SCENARIO` → stop. Show the quoted scenario. Launch **Dima** to discuss the conflict and the use cases. Do not write an ADR this turn. "The old scenario stands" switches to `ALREADY SPECIFIED`. When the user agrees the update, edit that ADR per **Update**, then the critic. Stop for `yes`.
+- `NOT SPECIFIED` → stop. If an ADR covers that part, ask to add the scenario there. A new ADR only when none covers the part. Do not invent one.
 
 ## Dialogue gate
 
@@ -41,7 +41,7 @@ On a later message in this chat:
 
 ## Outcome gate
 
-Launch **brain** with **outcome only** and **developer-workflow**. No plan.
+Launch **brain** with **outcome only** and **developer-workflow**. No plan. When an ADR already covers that part, edit it per **Update**. When none does, write a new `proposed` ADR.
 
 Then launch **critic** on that ADR.
 
@@ -52,7 +52,7 @@ On a later message:
 - A replacement → brain **outcome only** again, then critic again. Stop again.
 - `yes`, `approve`, or `adr is good` → brain accepts the ADR per **developer-workflow**. Launch **tester**, then **test check**, per **Retries**. `READY` starts Phase 1. A stop in those sections stops the pipeline. Do not launch the plan.
 - Tester stops on an existing use-case test → stop the pipeline. Show both. Do not launch the plan.
-- They drop the ADR and keep exploring → brain deletes that `proposed` ADR, then Dima.
+- They drop a `proposed` ADR and keep exploring → brain deletes that file, then Dima. They refuse an edit of an accepted ADR → brain restores the accepted wording, then Dima.
 
 ## Phase 1 — brain plan
 
