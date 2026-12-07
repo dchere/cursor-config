@@ -73,7 +73,7 @@ Delivery wrapping: **developer-workflow** Output style. Thinking order stays the
 | Principle | Practical check |
 |-----------|-----------------|
 | **SRP** | One reason to change per module/class |
-| **OCP** | Extend via new types, not edits to stable core |
+| **OCP** | A new kind of thing in the domain, or a new plug-in behind an existing contract, is a new type. A change to a part edits that part. Do not add a type to avoid the edit |
 | **LSP** | Subtypes interchangeable without surprises; must not ignore or disable base methods |
 | **ISP** | Small, focused interfaces |
 | **DIP** | Abstractions at boundaries (DB, LLM, APIs) |
