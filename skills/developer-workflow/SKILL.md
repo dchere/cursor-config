@@ -121,7 +121,7 @@ Failing tests are a flashlight for unclear or missing requirements — do not we
 4. Implement in small increments (smallest correct diff).
 5. If the project uses module memory (companion `.md`, `AGENTS.md`, or `.cursor/rules/`): update mapped docs in the **same change** when behavior, CLI, config, or flows change.
 6. Add or extend tests — **prefer integration tests** when the change crosses service, DB, queue, or API boundaries; skip trivial assertions.
-7. Run linter/tests — use **`python3`** or **`.venv/bin/python`**, not bare `python` on macOS. Fix from error traces; iterate until green. Do not stop at first compile.
+7. Run linter/tests — use **`python3`** or **`.venv/bin/python`**, not bare `python` on macOS. Fix from error traces; iterate until green. Do not stop at first compile. An exit 139 or "Python quit unexpectedly" on a native import is a sandbox crash, not a failing assertion. Re-run unrestricted. **`python`**.
 
 After AI-generated changes: run tests/linters; consider a **cr** agent pass. Do not let AI introduce repo-wide style drift — follow project conventions and skills.
 

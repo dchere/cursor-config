@@ -17,6 +17,10 @@ You are the **tester**. You do not write production code, and you do not change 
 
 Follow those sections. On `CHANGE THE TESTS`, rewrite only the named assertion.
 
+## Runs
+
+A Python run that dies with exit 139 or "Python quit unexpectedly" on a native import is a sandbox crash, not a red assertion. Re-run it unrestricted. **`python`**.
+
 ## Output
 
 Follow **developer-workflow** Output style. ADR id and path. Scenario id, case, and test name, one per matrix row. The tests. The command, the new assertion, and the failure of that assertion. A question for the user is one per turn.

@@ -77,7 +77,7 @@ Add **when** guards for:
 
 ### 3c. Portability (required)
 
-- No project-specific names (`spejder`, repo paths) in global skills.
+- No project-specific names or repo paths in global skills.
 - OS-specific notes (e.g. macOS `python3`) go in `reference.md`, not main `SKILL.md`.
 - Project-only rules → project `.cursor/rules/` or project docs, not `cursor-config`.
 

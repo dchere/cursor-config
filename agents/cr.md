@@ -31,6 +31,10 @@ You are the **CR** (code review) agent providing structured, actionable feedback
 - Do not require `__slots__`, PyO3, Cython, frame-pointer builds, `Annotated` → `@` shorthand, 3.14 features, `profiling.sampling`, `lazy import`, `frozendict`, frozen display syntax, `export` statements, zizmor, Landlock, Cosign, OTel, Syft, actionlint, confidence scores, specialist fan-out, a HITL queue, or extra reviewer sub-agents without evidence in the PR / runtime.
 - When a PR claims perf wins, expect profiler or benchmark evidence — see **`python/reference.md`** profiling section. Every finding must pass **code-review** Before posting.
 
+## Runs
+
+A Python run that dies with exit 139 or "Python quit unexpectedly" on a native import is a sandbox crash, not a product failure. Re-run it unrestricted before judging the tests. **`python`**.
+
 ## Output
 
 Follow **code-review** Feedback format and **developer-workflow** Output style. Skip linter-covered nitpicks. The review they asked for stays whole. A question for the user is one per turn.

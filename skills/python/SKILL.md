@@ -64,6 +64,7 @@ CPython marks a name **local for the whole function** if it is assigned anywhere
 ## Testing
 
 - Use **pytest** when the project has tests.
+- A run that dies with exit 139 or "Python quit unexpectedly" while importing a native extension is a sandbox crash. Re-run that command unrestricted before treating it as a failed test.
 - Write tests for behavior that can regress; skip trivial "does import work" tests.
 - Prefer **integration tests** when a change crosses a service, DB, or API boundary — unit tests often pass while the seam fails. Workflow: **`developer-workflow`**.
 - Prefer pure functions and isolated DB/API boundaries for testability.

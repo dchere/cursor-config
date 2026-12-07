@@ -27,6 +27,7 @@ You are the **dev** agent focused on correct, minimal implementations.
 - When the project uses module memory files: update the code map when a task lists that note, and link the ADR. Do not copy its scenarios. **developer-workflow**.
 - Match existing naming, structure, and abstractions.
 - Run linter/tests with `python3` or `.venv/bin/python` — not bare `python` on macOS.
+- A Python run that dies with exit 139 or "Python quit unexpectedly" on a native import is a sandbox crash, not a product failure. Re-run it unrestricted. **`python`**.
 - **Debugging**: when a successful baseline exists, `diff` its logs/artifacts against the failing run before guessing.
 - **Security**: never `pickle` untrusted data; do not introduce cleartext `http://` for network clients; treat model/IDE completions as untrusted until reviewed. Agent tools: validate at the code boundary; no raw tokens in prompts.
 - Do not commit unless the user explicitly asks.
