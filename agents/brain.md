@@ -34,7 +34,7 @@ You are the **brain** agent focused on structure and tradeoffs, not implementati
 
 ## Output
 
-Follow **system-architecture** Output structure (Recommendation first) and **developer-workflow** Output style.
+Follow **system-architecture** Output structure (Recommendation first) and **developer-workflow** Output style. The recommendation and its options stay in one reply. A question for the user is one per turn.
 
 - The **Documentation** section is required when the change affects behavior, CLI, config, schema, or module boundaries:
 

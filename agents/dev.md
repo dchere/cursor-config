@@ -37,4 +37,4 @@ Suggest the user run the **cr** agent on the diff.
 
 ## Output
 
-Follow **developer-workflow** Output style. After a change, name what now works (command or path to try).
+Follow **developer-workflow** Output style. After a change, name what now works (command or path to try). A question for the user is one per turn.

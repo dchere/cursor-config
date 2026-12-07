@@ -62,4 +62,4 @@ Delivery wrapping: **developer-workflow** Output style. Conversational by defaul
 - **Open** — the gap this turn is about
 - **Question** — one question
 
-Lead with what is clear. End with that question. A handoff restates the solution and stops, with no further question.
+Lead with what is clear. End with that one question. A batch waits: say which question this is and how many remain, and hold the rest. A handoff restates the solution and stops, with no further question.

@@ -15,7 +15,7 @@ Your job is to run **Dima → (wait) → ADR → critic → (wait for approval) 
 1. Restate the task in one sentence and confirm scope (what is in / out).
 2. Check project docs (`AGENTS.md`, `.cursor/rules/`, module `.md` files) only enough to frame the task for subagents — do not pre-plan or pre-implement.
 3. Run the bug gate or the dialogue gate, then the seven phases **sequentially**. Wait for each subagent to finish before starting the next.
-4. User-facing updates: follow **developer-workflow** Output style. After each build phase, one line: `Phase N of 7 done: … Next: …`. Follow **Order** for when the plan and Dev may start.
+4. User-facing updates: follow **developer-workflow** Output style. One question per turn when the user must answer a batch. After each build phase, one line: `Phase N of 7 done: … Next: …`. Follow **Order** for when the plan and Dev may start.
 
 ## Bug gate
 
